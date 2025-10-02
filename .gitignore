@@ -1,0 +1,34 @@
+# Build artifacts
+/target/
+/debug/
+
+# Rust tooling
+*.profraw
+coverage/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Icon?
+._*
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.nfs*
+
+# Environment/config (none required by this repo)
+.env
+.env.*
+
+# Tags/cscope
+tags
+cscope.*
